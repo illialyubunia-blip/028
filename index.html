@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Assignment 2</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .chat-container {
+            max-width: 950px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .message-row {
+            display: grid;
+            grid-template-columns: 170px 1fr 170px;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.82rem;
+            color: #888;
+        }
+
+        .user-info img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: #ddd;
+        }
+
+        .info-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .name {
+            font-weight: 700;
+            color: #333;
+        }
+
+        .bubble {
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #2c3e50;
+        }
+
+        /* Повідомлення зліва (Рожеві) */
+        .left-msg .user-info {
+            grid-column: 1;
+            text-align: right;
+            justify-content: flex-end;
+        }
+        .left-msg .bubble {
+            grid-column: 2;
+            background-color: #ffb7c5;
+        }
+
+        /* Повідомлення справа (Блакитні) */
+        .right-msg .user-info {
+            grid-column: 3;
+            text-align: left;
+            justify-content: flex-start;
+        }
+        .right-msg .bubble {
+            grid-column: 2;
+            background-color: #a0d8ef;
+        }
+
+        .empty {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="chat-container">
+        
+        <div class="message-row left-msg">
+            <div class="user-info">
+                <div class="info-text">
+                    <span class="name">Anie Smith</span>
+                    <span>4 hours ago</span>
+                </div>
+                <img src="img/user.img" alt="Avatar">
+            </div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut in enim scelerisque, pharetra velit id, maximus nunc. 
+            </div>
+            <div class="empty"></div>
+        </div>
+
+        <div class="message-row right-msg">
+            <div class="empty"></div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce auctor nibh at consequat efficitur. Sed do eiusmod tempor.
+            </div>
+            <div class="user-info">
+                <img src="img/user.img" alt="Avatar">
+                <div class="info-text">
+                    <span class="name">Jack Silverston</span>
+                    <span>4 hours ago</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="message-row left-msg">
+            <div class="user-info">
+                <div class="info-text">
+                    <span class="name">Anie Smith</span>
+                    <span>4 hours ago</span>
+                </div>
+                <img src="img/user.img" alt="Avatar">
+            </div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam lacinia velit id venenatis sodales. 
+            </div>
+            <div class="empty"></div>
+        </div>
+
+        <div class="message-row right-msg">
+            <div class="empty"></div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris ac mi quis ante dignissim tempus in non nulla.
+            </div>
+            <div class="user-info">
+                <img src="img/user.img" alt="Avatar">
+                <div class="info-text">
+                    <span class="name">Jack Silverston</span>
+                    <span>3 hours ago</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="message-row left-msg">
+            <div class="user-info">
+                <div class="info-text">
+                    <span class="name">Anie Smith</span>
+                    <span>3 hours ago</span>
+                </div>
+                <img src="img/user.img" alt="Avatar">
+            </div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce quis ex fringilla, congue diam vel, sodales tortor.
+            </div>
+            <div class="empty"></div>
+        </div>
+
+        <div class="message-row right-msg">
+            <div class="empty"></div>
+            <div class="bubble">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur quis dolor eget elit pulvinar sollicitudin.
+            </div>
+            <div class="user-info">
+                <img src="img/user.img" alt="Avatar">
+                <div class="info-text">
+                    <span class="name">Jack Silverston</span>
+                    <span>2 hours ago</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
